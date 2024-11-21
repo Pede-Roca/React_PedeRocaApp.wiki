@@ -62,8 +62,6 @@ Paulo: Desenvolvimento Backend – Trabalha no desenvolvimento e na manutenção
 
 # Documentação do Front-End do Projeto
 
----
-
 ## Introdução ao Front-End
 
 O front-end deste projeto foi desenvolvido com o objetivo de criar uma interface de usuário interativa e amigável para os usuários finais. A interface permite que os usuários naveguem, interajam e utilizem as funcionalidades do sistema de forma eficiente e intuitiva.
@@ -75,8 +73,6 @@ O front-end deste projeto foi desenvolvido com o objetivo de criar uma interface
 - **Axios**: Para realizar chamadas HTTP e comunicação com a API backend.
 - **Bootstrap**: Para estilização e criação de layouts responsivos.
 - **Firebase**: Para autenticação e armazenamento de dados.
-
----
 
 ## Estrutura de Pastas
 
@@ -99,8 +95,6 @@ A organização das pastas no projeto segue uma estrutura lógica para facilitar
   - **index.css**: Estilização global adicional.
   - **main.jsx**: Ponto de entrada da aplicação.
   - **normalize.css**: Reset de CSS para garantir consistência entre navegadores.
-
----
 
 ## Organização dos Arquivos
 
@@ -127,8 +121,6 @@ Para adicionar um novo componente:
 2. Crie um arquivo de estilo correspondente na mesma pasta (ex.: `NovoComponente.module.css`).
 3. Importe e utilize o novo componente em uma página ou outro componente conforme necessário.
 
----
-
 ## Comentários e Dicas Gerais
 
 ### Boas Práticas
@@ -142,8 +134,6 @@ Para adicionar um novo componente:
 - A documentação do projeto pode ser encontrada no repositório, na pasta `docs`.
 - Para configurar o ambiente local, siga as instruções no arquivo `README.md` do repositório.
 
----
-
 ## Links Úteis
 
 - [Documentação do React](https://reactjs.org/docs/getting-started.html)
@@ -151,7 +141,6 @@ Para adicionar um novo componente:
 - [Documentação do Bootstrap](https://getbootstrap.com/docs/5.1/getting-started/introduction/)
 - [Documentação do Firebase](https://firebase.google.com/docs)
 
----
 ## Descrição dos Principais Componentes
 
 ### Home.jsx
@@ -211,8 +200,6 @@ Para adicionar um novo componente:
 - **Responsabilidades**:
   - Exibir e gerenciar a assinatura de planos.
 
----
-
 ## Diagramas de Componentes
 
 Para ilustrar a hierarquia e interação entre os componentes, utilize ferramentas como Figma ou Lucidchart para criar diagramas visuais. Aqui está um exemplo de como a hierarquia de componentes pode ser representada:
@@ -242,9 +229,9 @@ App.jsx
 - **Exemplo de Uso**:
   - O estado de autenticação é gerenciado no `AuthProvider` e acessado em componentes filhos através do contexto.
 
-### Estado Local
+## Estado Local
 
-#### Hooks de Estado
+### Hooks de Estado
 
 - **useState**:
   - Utilizado para gerenciar estados locais em componentes individuais.
@@ -252,8 +239,6 @@ App.jsx
 - **useEffect**:
   - Utilizado para efeitos colaterais, como chamadas de API ou manipulação do DOM.
   - Exemplo: `useEffect(() => { ... }, [auth]);` no componente `App.jsx` para monitorar mudanças na autenticação.
-
----
 
 ## Uso de Contextos e Hooks Customizados
 
@@ -268,5 +253,3 @@ App.jsx
 - **userAuthentication**:
   - **Descrição**: Hook personalizado para lidar com a lógica de autenticação.
   - **Uso**: Simplifica a lógica de autenticação e pode ser reutilizado em diferentes componentes.
-
----
